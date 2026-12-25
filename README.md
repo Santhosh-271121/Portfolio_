@@ -1,7 +1,7 @@
 # Santhosh C — Data Science Portfolio
 
 <p align="center">
-  <strong>Data Scientist | Python | SQL | Machine Learning | Power BI</strong>
+  <strong>Data Scientist | Python | SQL | Machine Learning | Power BI | Software Development</strong>
 </p>
 
 <p align="center">
